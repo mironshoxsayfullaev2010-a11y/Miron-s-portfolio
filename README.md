@@ -1,16 +1,31 @@
-# React + Vite
+# Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My personal portfolio website, built with React and Tailwind CSS. A dark, developer-style one-page site that presents who I am, what I work with and the projects I have built.
 
-Currently, two official plugins are available:
+## Sections
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Hero**: short introduction
+- **Skills**: technologies I work with
+- **Projects**: selected projects with live links
+- **About**: more about me
+- **Footer**: contact links
 
-## React Compiler
+## Tech stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+React 19 · Vite · Tailwind CSS 4 · Space Grotesk and Fira Code fonts
 
-## Expanding the ESLint configuration
+## Run locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+~~~bash
+git clone https://github.com/mironshoxsayfullaev2010-a11y/Miron-s-portfolio.git
+cd Miron-s-portfolio
+npm install
+npm run dev
+~~~
+
+## Build for production
+
+~~~bash
+npm run build
+npm run preview
+~~~
